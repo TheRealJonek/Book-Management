@@ -1,4 +1,4 @@
-// Book data (JSON-like structure)
+// Book data
 let books = [
     { title: "Atomic Habits", author: "James Clear", year: 2018, genre: "Self-help" },
     { title: "War and Peace", author: "Leo Tolstoy", year: 1867, genre: "Historical novel" },
@@ -24,7 +24,7 @@ function displayBooks() {
     });
 }
 
-// ADD BOOK
+// Adding books
 document.getElementById("addForm").addEventListener("submit", function (e) {
     e.preventDefault();
 
@@ -34,21 +34,21 @@ document.getElementById("addForm").addEventListener("submit", function (e) {
     const genre = document.getElementById("addGenre").value.trim();
 
     if (!title || !author || !year || !genre || isNaN(year)) {
-        showMessage("Please enter valid book details.");
+        showMessage("!!!Please enter valid book details!!!");
         return;
     }
 
     if (books.some(book => book.title === title)) {
-        showMessage("Book already exists.");
+        showMessage("!!!Book already exists!!!");
         return;
     }
 
     books.push({ title, author, year, genre });
     displayBooks();
-    showMessage("Book added successfully.");
+    showMessage("!!!Book added successfully!!!");
 });
 
-// UPDATE BOOK
+// Updating books
 document.getElementById("updateForm").addEventListener("submit", function (e) {
     e.preventDefault();
 
@@ -72,7 +72,7 @@ document.getElementById("updateForm").addEventListener("submit", function (e) {
     showMessage("Book updated successfully.");
 });
 
-// REMOVE BOOK
+// Removing books
 function removeBook() {
     const title = document.getElementById("removeTitle").value.trim();
     const index = books.findIndex(b => b.title === title);

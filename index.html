@@ -9,7 +9,6 @@
 
     <h1>Book Management Application</h1>
 
-    <!-- DISPLAY BOOKS -->
     <table id="bookTable">
         <thead>
             <tr>
@@ -24,7 +23,6 @@
         </tbody>
     </table>
 
-    <!-- ADD BOOK -->
     <h2>Add Book</h2>
     <form id="addForm">
         <input type="text" id="addTitle" placeholder="Title" required>
@@ -34,7 +32,6 @@
         <button type="submit">Add Book</button>
     </form>
 
-    <!-- UPDATE BOOK -->
     <h2>Update Book</h2>
     <form id="updateForm">
         <input type="text" id="title" placeholder="Existing Title" required>
@@ -44,14 +41,12 @@
         <button type="submit">Update Book</button>
     </form>
 
-    <!-- REMOVE BOOK -->
     <h2>Remove Book</h2>
     <input type="text" id="removeTitle" placeholder="Title of book to remove">
     <button onclick="removeBook()">Remove</button>
 
     <p id="message"></p>
 
-    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
 </body>
 </html>
