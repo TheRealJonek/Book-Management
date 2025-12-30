@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Book Management Application</h1>
+
+    <!-- DISPLAY BOOKS -->
+    <table id="bookTable">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Author</th>
+                <th>Year</th>
+                <th>Genre</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- JavaScript inserts rows here -->
+        </tbody>
+    </table>
+
+    <!-- ADD BOOK -->
+    <h2>Add Book</h2>
+    <form id="addForm">
+        <input type="text" id="addTitle" placeholder="Title" required>
+        <input type="text" id="addAuthor" placeholder="Author" required>
+        <input type="number" id="addYear" placeholder="Year" required>
+        <input type="text" id="addGenre" placeholder="Genre" required>
+        <button type="submit">Add Book</button>
+    </form>
+
+    <!-- UPDATE BOOK -->
+    <h2>Update Book</h2>
+    <form id="updateForm">
+        <input type="text" id="title" placeholder="Existing Title" required>
+        <input type="text" id="author" placeholder="New Author" required>
+        <input type="number" id="year" placeholder="New Year" required>
+        <input type="text" id="genre" placeholder="New Genre" required>
+        <button type="submit">Update Book</button>
+    </form>
+
+    <!-- REMOVE BOOK -->
+    <h2>Remove Book</h2>
+    <input type="text" id="removeTitle" placeholder="Title of book to remove">
+    <button onclick="removeBook()">Remove</button>
+
+    <p id="message"></p>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+</body>
+</html>
